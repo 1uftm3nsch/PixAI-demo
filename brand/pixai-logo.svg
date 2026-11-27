@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="80" viewBox="0 0 264 80" fill="none" role="img" aria-labelledby="title">
+  <title id="title">PixAI</title>
+  <rect x="8" y="8" width="64" height="64" rx="17" fill="#4F7B65"/>
+  <path d="M42 25H27a5 5 0 0 0-5 5v23a5 5 0 0 0 5 5h25a5 5 0 0 0 5-5V40" stroke="#F1F5EF" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m23 49 10-10 9 9 6-6 9 10" stroke="#F1F5EF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="2.5" fill="#F1F5EF"/>
+  <path d="m54 18 3.3 8.7L66 30l-8.7 3.3L54 42l-3.3-8.7L42 30l8.7-3.3L54 18Z" fill="#DFC7A8"/>
+  <text x="91" y="55" fill="#304B3B" font-family="Segoe UI,Arial,sans-serif" font-size="47" font-weight="700" letter-spacing="-2">PixAI</text>
+</svg>

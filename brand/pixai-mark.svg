@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">PixAI — khung ảnh và tia sáng AI</title>
+  <rect width="64" height="64" rx="17" fill="#4F7B65"/>
+  <path d="M34 17H19a5 5 0 0 0-5 5v23a5 5 0 0 0 5 5h25a5 5 0 0 0 5-5V32" stroke="#F1F5EF" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m15 41 10-10 9 9 6-6 9 10" stroke="#F1F5EF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="2.5" fill="#F1F5EF"/>
+  <path d="m46 10 3.3 8.7L58 22l-8.7 3.3L46 34l-3.3-8.7L34 22l8.7-3.3L46 10Z" fill="#DFC7A8"/>
+</svg>

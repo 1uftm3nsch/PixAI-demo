@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title">
+  <title id="title">PixAI — biểu tượng một màu</title>
+  <path d="M34 17H19a5 5 0 0 0-5 5v23a5 5 0 0 0 5 5h25a5 5 0 0 0 5-5V32M15 41l10-10 9 9 6-6 9 10" stroke="#304B3B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="2.5" fill="#304B3B"/>
+  <path d="m46 10 3.3 8.7L58 22l-8.7 3.3L46 34l-3.3-8.7L34 22l8.7-3.3L46 10Z" fill="#304B3B"/>
+</svg>
